@@ -225,6 +225,7 @@ body{
 .sns{display:flex;gap:10px;margin-bottom:16px}
 .sns a{flex:1;display:flex;align-items:center;justify-content:center;min-height:44px;border:1px solid rgba(228,205,139,.5);border-radius:8px;text-decoration:none;font-size:12.5px;letter-spacing:.1em;color:var(--paper)}
 .cta-box .lead{font-size:13.5px;color:#E6EDE6;line-height:2.05;margin-bottom:16px}
+.cta-box .cta-note{font-size:12px;color:var(--mist,#9d9bb8);text-align:center;margin-top:12px;line-height:1.7}
 .cta-box img.thumb{
   width:100%;border-radius:6px;margin-bottom:14px;display:block;
   border:1px solid rgba(228,205,139,.25);
@@ -320,6 +321,7 @@ body{
       <p class="lead" id="ctaLead"></p>
       <img class="thumb" id="ctaThumb" alt="" style="display:none">
       <a class="btn btn-gold" id="ctaBtn" target="_blank" rel="noopener"></a>
+      <p class="cta-note">タロットと合わせて、鑑定書にまとめてお届けします。</p>
     </div>
 
     <div class="share-row" style="display:flex;gap:10px">
@@ -462,7 +464,7 @@ const CTA_DEFAULT = {
   marugoto: {label:"まるごと整理する", url:"https://coconala.com/services/3506681", thumb:'', show:true},
   sekai: {label:'', url:'', thumb:'', show:false}
 };
-const CTA_LEAD = "あなたのすり減り方に、名前はつきました。お相手の本音と、そこからの一歩は、国家資格キャリアコンサルタントが、鑑定書というかたちでお作りしています。";
+const CTA_LEAD = 'しんどいのは、あなたが弱いからではありません。どこですり減っているかと、お相手との関係は、個別の鑑定で読み解けます。';
 const CARD_IMAGES = { /* リポジトリ同梱のライダー版。スプシ「カード画像」シートのURLがあれば上書き可能 */
   '愚者':'0fool.jpg', '魔術師':'1magician.jpg', '女教皇':'2highpreistess.jpg',
   '女帝':'3empress.jpg', '皇帝':'4emperor.jpg', '教皇':'5hierophant.jpg',
